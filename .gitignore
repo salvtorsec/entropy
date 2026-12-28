@@ -1,0 +1,13 @@
+__pycacache__/
+.venv
+
+entropy.elf
+entropy.exe
+entropy
+*.bin
+*.out
+*.o
+
+samples/*.elf
+samples/*.exe
+samples/*.bin
